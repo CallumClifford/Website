@@ -1,0 +1,21 @@
+Welcome to my website
+
+* <span class="important">A test</span>
+* test 2
+
+<div class="important">
+
+testing testing hello hello.
+
+</div>
+
+
+::: {.important}
+
+ALso testing more stuff
+
+:::
+
+:::{.other}
+this text is other.
+:::
